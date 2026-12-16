@@ -1,0 +1,23 @@
+[
+    {
+        "id": "cisnt.fyi",
+        "uri": "https://cisnt.fyi/88x31/trans.png",
+        "alt": "trans flag",
+        "link": "https://www.cisnt.fyi",
+        "sha256": "513af021e4f44c2afba817a966d1d5329f2e29208a775958b1267447bea4791f"
+    },
+    {
+        "id": "cisnt.fyi/genderfluid",
+        "uri": "https://cisnt.fyi/88x31/genderfluid.png",
+        "alt": "genderfluid flag",
+        "link": "https://www.cisnt.fyi/genderfluid",
+        "sha256": "5a44ef21fad576ae70081cd35803004ea8dc588bddbac339952733de122185ba"
+    }, 
+    {
+        "id": "cisnt.fyi/enby",
+        "uri": "https://cisnt.fyi/88x31/enby.png",
+        "alt": "non binary flag",
+        "link": "https://www.cisnt.fyi/enby",
+        "sha256": "117a9e8d9115d79b1ba7967603c3881e9bae4d1a08b0d5a7f192feb95f49ef32"
+    }
+]
